@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>PTPC Market</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto;
+color:#f5f5f7;
+
+/* Farbverlauf */
+background:linear-gradient(to top,#2b2b2b,#000000);
+min-height:100vh;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 40px;
+border-bottom:1px solid #1d1d1f;
+position:sticky;
+top:0;
+background:rgba(0,0,0,0.6);
+backdrop-filter:blur(10px);
+}
+
+.logo{
+font-size:20px;
+font-weight:600;
+letter-spacing:2px;
+}
+
+.menu a{
+margin-left:25px;
+text-decoration:none;
+color:#a1a1a6;
+cursor:pointer;
+}
+
+.menu a:hover{
+color:white;
+}
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:120px 20px 80px;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:20px;
+color:#a1a1a6;
+}
+
+/* SECTIONS */
+
+.section{
+max-width:1100px;
+margin:auto;
+padding:80px 20px;
+}
+
+.section h2{
+text-align:center;
+font-size:32px;
+margin-bottom:50px;
+}
+
+/* PRODUCTS */
+
+.products{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.product{
+background:rgba(20,20,20,0.8);
+border:1px solid #2a2a2a;
+border-radius:18px;
+padding:30px;
+width:270px;
+text-align:center;
+transition:.3s;
+backdrop-filter:blur(6px);
+}
+
+.product:hover{
+transform:translateY(-6px);
+border-color:#3a3a3a;
+}
+
+.product img{
+width:100%;
+border-radius:12px;
+margin-bottom:15px;
+}
+
+.price{
+margin:10px 0;
+color:#a1a1a6;
+}
+
+.btn{
+background:#f5f5f7;
+color:black;
+padding:10px 22px;
+border-radius:20px;
+display:inline-block;
+cursor:pointer;
+margin-top:10px;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+/* INFO */
+
+.features{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.feature{
+max-width:250px;
+text-align:center;
+color:#a1a1a6;
+}
+
+/* SUPPORT */
+
+.support{
+text-align:center;
+}
+
+.discord{
+background:#5865F2;
+padding:12px 25px;
+border-radius:20px;
+display:inline-block;
+margin-top:20px;
+cursor:pointer;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:40px;
+color:#777;
+border-top:1px solid #1d1d1f;
+margin-top:60px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">PTPC</div>
+
+<div class="menu">
+<a onclick="scrollToSection('home')">Home</a>
+<a onclick="scrollToSection('produkte')">Produkte</a>
+<a onclick="scrollToSection('infos')">Infos</a>
+<a onclick="scrollToSection('support')">Support</a>
+</div>
+
+</nav>
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<h1>PTPC Market</h1>
+
+<p>Simple. Clean. Premium.</p>
+
+</section>
+
+
+<!-- PRODUKTE -->
+
+<section class="section" id="produkte">
+
+<h2>Produkte</h2>
+
+<div class="products">
+
+<div class="product">
+<img src="product1.png">
+<h3>PRVT Cheat</h3>
+<div class="price">30€</div>
+<div class="btn">Jetzt kaufen</div>
+</div>
+
+<div class="product">
+<img src="Screenshot 2026-03-16 144228.png">
+<h3>Triggerbot</h3>
+<div class="price">10€</div>
+<div class="btn">Jetzt kaufen</div>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- INFOS -->
+
+<section class="section" id="infos">
+
+<h2>Infos</h2>
+
+<div class="features">
+
+<div class="feature">
+<h3>Performance</h3>
+<p>Optimierte Systeme für maximale Stabilität.</p>
+</div>
+
+<div class="feature">
+<h3>Updates</h3>
+<p>Regelmäßige Updates und Verbesserungen.</p>
+</div>
+
+<div class="feature">
+<h3>Support</h3>
+<p>Direkter Support über Discord.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- SUPPORT -->
+
+<section class="section support" id="support">
+
+<h2>Support</h2>
+
+<p>Bei Fragen oder Problemen komm auf unseren Discord.</p>
+
+<div class="discord" onclick="window.open('https://discord.gg/qMdsTvUS')">
+Discord öffnen
+</div>
+
+</section>
+
+
+<footer>
+
+© PTPC Market
+
+</footer>
+
+
+<script>
+
+function scrollToSection(id){
+
+document.getElementById(id).scrollIntoView({
+behavior:"smooth"
+})
+
+}
+
+</script>
+
+</body>
+</html>
